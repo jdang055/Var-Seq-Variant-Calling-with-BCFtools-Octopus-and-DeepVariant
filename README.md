@@ -10,5 +10,5 @@ Contains [full report](/report/VARSeq_Variant_Calling.html) of the VAR-Seq workf
 ## 💻 DeepVariant 
 
 ## 💾 Dataset
-Dataset which the samples for the project analysis was selected. 
+[Dataset](/dataset/Fulgione%20et%20al.%202018.pdf) which the samples for the project analysis was selected. 
 https://www.nature.com/articles/s41467-022-28800-z
