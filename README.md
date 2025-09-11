@@ -8,6 +8,7 @@ Contains [full report](/report/VARSeq_Variant_Calling.html) of the VAR-Seq workf
 [Presentation](/presentation/VAR-Seq%20(BCFtools,%20Octopus,%20DeepVariant)-v0.pdf) of the methods and progress made in the VAR-Seq Project for DeepVariant, BCFtools, and Octopus.
 
 ## 💻 DeepVariant 
+Contains the DeepVariant paper source, my DeepVariant paper presentation, the bash scripts for the DeepVariant calling pipeline, and my visualizations generated. 
 
 ## 💾 Dataset
 [Dataset](/dataset/Fulgione%20et%20al.%202018.pdf) which the samples for the project analysis was selected. 
