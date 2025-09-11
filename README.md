@@ -7,4 +7,6 @@ Contains [full report](/report/VARSeq_Variant_Calling.html) of the VAR-Seq workf
 ## 👨🏻‍🏫 Presentation
 [Presentation](/presentation/VAR-Seq%20(BCFtools,%20Octopus,%20DeepVariant)-v0.pdf) of the methods and progress made in the VAR-Seq Project for DeepVariant, BCFtools, and Octopus.
 
-#
+## 💻 DeepVariant 
+
+## 💾 Dataset
