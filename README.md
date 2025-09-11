@@ -5,4 +5,4 @@ Project report running variant workflows and comparing the performance of varian
 Contains [full report](/report/VARSeq_Variant_Calling.html) of the VAR-Seq workflow, visualization (Venn diagrams, UpSet plots, etc.), and analysis for variant callers DeepVariant, Octopus, and BCFtools, comparing their performances within various parameters (PPV, sensitivity, jaccard index, etc.)
 
 # 👨🏻‍🏫 Presentation
-[Presentation](/presentation/VAR-Seq (BCFtools, Octopus, DeepVariant)-v0.pdf) [Presentation](/presentation/VAR-Seq%20(BCFtools,%20Octopus,%20DeepVariant)-v0.pdf) of the methods and progress made in the VAR-Seq Project for DeepVariant, BCFtools, and Octopus.
+[Presentation](/presentation/VAR-Seq%20(BCFtools,%20Octopus,%20DeepVariant)-v0.pdf) of the methods and progress made in the VAR-Seq Project for DeepVariant, BCFtools, and Octopus.
