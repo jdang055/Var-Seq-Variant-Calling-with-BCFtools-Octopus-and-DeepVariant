@@ -11,4 +11,4 @@ Contains [full report](/report/VARSeq_Variant_Calling.html) of the VAR-Seq workf
 
 ## 💾 Dataset
 Dataset which the samples for the project analysis was selected. 
-Fulgione A, Neto C, Elfarargi AF, Tergemina E, Ansari S, Göktay M, Dinis H, Döring N, Flood PJ, Rodriguez-Pacheco S, et al (2022) Parallel reduction in flowering time from de novo mutations enable evolutionary rescue in colonizing lineages. Nat Commun 13: 1461
+https://www.nature.com/articles/s41467-022-28800-z
